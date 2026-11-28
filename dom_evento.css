@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fa;
+    color: #1f2937;
+}
+
+#encabezado  {
+    padding: 25px 15px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.tema-azul {
+    background-color: #0b2545;
+}
+
+.tema-gris {
+    background-color: #4b5563;
+}
+
+.tema-verde {
+    background-color: #166534;
+}
+
+#encabezado hi {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#control-color button {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    padding: 6px 22px;
+    font-size: 15px;
+    margin: 8px 4px 0 4px;
+    cursor: pointer;
+}
+
+
+.contenedor {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.fila-input {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.fila-input label {
+    width: 100%;
+    font-size: 14px;
+}
+
+#ingreso-tarea {
+    flex: 1;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+}
+
+#btn-agregar {
+    padding: 10px 20px;
+    font-size: 15px;
+    background-color: #0b2545;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+.meta-input {
+    margin-top: 6px;
+    font-size: 13px;
+}
+
+#contador-caracteres {
+    color: #64748b;
+}
+
+.aviso-error {
+    color: #b91c1c;
+    margin-top: 4px;
+}
+
+.tareas {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.tarea-item {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.resaltada {
+    background-color: #e2e8f0;
+}
+
+.completada {
+    text-decoration: line-through;
+    color: #6b7280;
+}

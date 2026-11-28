@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Lista de tareas</title>
+        <link rel="stylesheet" href="dom_evento.css" />
+        <script src="dom_evento.js" defer></script>
+    </head>
+
+    <body>
+        <header id="encabezado" class="tema-azul">
+            <h1>LISTA DE TAREAS</h1>
+            <nav id="control-color">
+                <button type="button" id="btn-azul">Azul</button>
+                <button type="button" id="btn-gris">Gris</button>
+                <button type="button" id="btn-verde">Verde</button>
+            </nav>
+        </header>
+
+        <main class="contenedor">
+            <section class="formulario-tarea">
+                <form id="form-tarea" class="fila-input">
+                    <label for="ingreso-tarea" ></label>
+                    <input type="text" id="ingreso-tarea" maxlength="40" placeholder="Escriba una tarea" autocomplete="off">
+                    <button type="submit" id="btn-agregar">Agregar</button>
+                </form>
+
+                <aside class="meta-input">
+                    <output id="contador-caracteres" for="input-tarea">0/40 caracteres</output>
+                    <p id="mensaje-error" class="aviso-error"></p>
+                </aside>
+
+                </section>
+
+                <section>
+                <ul id="lista-tareas" class="tareas"></ul>
+                </section>
+        </main>
+    </body>
+</html>
